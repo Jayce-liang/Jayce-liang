@@ -22,5 +22,6 @@ jobs:
           SHOW_LINES_OF_CODE: "false"
           UPDATED_DATE_FORMAT: "%Y-%m-%d %H:%M:%S"
           SHOW_LOC_CHART: "false"
+          SHOW_PROJECTS: "false"
           # SHOW_SHORT_INFO: "false"
           COMMIT_EMAIL: "76100439+Jayce-liang@users.noreply.github.com"
